@@ -32,20 +32,14 @@ advice. Decisions about your money stay yours.
   progress: money in, money out, what you kept, the categories that moved, your goals and habits, and
   one thing to change. The skill only reads.
 
-The plugin has no hooks, scripts, commands or agents, and installs nothing else on your computer.
+That is all the plugin holds. Nothing in it runs on your computer.
 
 ## Set it up
 
-1. Install the plugin. In Claude Code 2.1.275 or later you can also install it straight from this
-   repository:
-
-   ```
-   /plugin install fyncora --marketplace fyncora/plugin
-   ```
-
+1. Add the plugin from its page in Claude's directory.
 2. Connect Fyncora. In Claude on the web, on desktop and in Cowork, open the plugin's page and connect
-   Fyncora under **Connectors**. In Claude Code, run `/mcp`, choose Fyncora and sign in. On a Team or
-   Enterprise plan, an Owner of your organization adds the connector first.
+   Fyncora under **Connectors**. In Claude Code, open the list of MCP servers, choose Fyncora and sign
+   in. On a Team or Enterprise plan, an Owner of your organization adds the connector first.
 3. Sign in to Fyncora on the page that opens and choose **Allow**.
 4. Try it: "Which Fyncora account are you connected to?"
 
@@ -94,8 +88,8 @@ stops at once. To use it again, connect Fyncora in Claude and choose **Allow**. 
 connection you can also switch off single areas (money, goals, tasks or habits) or its right to write.
 
 Removing the plugin in Claude does not end that access: disconnect in Fyncora as well. To remove the
-plugin itself, remove it where you installed it: on the plugin's page in Claude, or in Claude Code with
-`/plugin` (in a terminal: `claude plugin uninstall fyncora`).
+plugin itself, remove it where you added it: on the plugin's page in Claude, or in the list of plugins
+in Claude Code.
 
 ## If something does not work
 

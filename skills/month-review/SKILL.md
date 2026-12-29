@@ -11,7 +11,7 @@ review only reads: it adds and changes nothing.
 It uses seven tools of the Fyncora connector: `get_months`, `get_financial_summary`, `list_accounts`,
 `analyze_spending`, `query_transactions`, `list_goals` and `list_habits`. If none of them is
 available, Fyncora is not connected yet. Say so, name where to connect it (in chat and Cowork under
-Connectors on the plugin's page, in Claude Code with `/mcp`), and stop there.
+Connectors on the plugin's page, in Claude Code in its list of MCP servers), and stop there.
 
 ## Which month
 
