@@ -1,7 +1,7 @@
 {
   "name": "fyncora",
   "displayName": "Fyncora",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask Claude about your own spending, accounts, budgets, bills, goals and habits in Fyncora, add tasks, transactions and check-ins, and review your month. Needs a Fyncora account with a trial or a Premium plan.",
   "author": {
     "name": "Fyncora",
@@ -12,10 +12,7 @@
   "repository": "https://github.com/fyncora/plugin",
   "license": "MIT",
   "keywords": ["personal finance", "budget", "spending", "net worth", "goals", "habits", "tasks"],
-  "network": {
-    "hosts": ["fyncora.com", "api.stytch.com"]
-  },
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://fyncora.com/help/ai-and-connectors/connect-your-own-ai",
   "supportUrl": "https://fyncora.com/contact",
   "privacyPolicyUrl": "https://fyncora.com/legal/privacy",
