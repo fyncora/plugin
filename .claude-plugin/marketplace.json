@@ -9,7 +9,7 @@
     {
       "name": "fyncora",
       "source": "./",
-      "description": "Ask Claude about your own spending, accounts, budgets, bills, goals and habits in Fyncora, add tasks, transactions and check-ins, and review your month. Needs a Fyncora account with a trial or a Premium plan."
+      "description": "Ask Claude about your own spending, accounts, budgets, bills, goals and habits in Fyncora, add tasks, transactions and check-ins, and review your month. Needs a Fyncora account with a trial or a Premium plan. Not financial advice."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "name": "fyncora",
   "displayName": "Fyncora",
-  "version": "1.0.1",
-  "description": "Ask Claude about your own spending, accounts, budgets, bills, goals and habits in Fyncora, add tasks, transactions and check-ins, and review your month. Needs a Fyncora account with a trial or a Premium plan.",
+  "version": "1.0.2",
+  "description": "Ask Claude about your own spending, accounts, budgets, bills, goals and habits in Fyncora, add tasks, transactions and check-ins, and review your month. Needs a Fyncora account with a trial or a Premium plan. Not financial advice.",
   "author": {
     "name": "Fyncora",
     "email": "hello@fyncora.com",

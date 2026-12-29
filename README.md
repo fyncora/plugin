@@ -10,6 +10,10 @@ go through your last month with you.
 **What you need:** a Fyncora account with an active trial or a Premium plan, your own or your
 household's. The plugin itself is free.
 
+**Not financial advice.** Claude answers from the records you keep in Fyncora and explains them.
+Fyncora and this plugin are not a financial, investment or tax adviser, and no answer is professional
+advice. Decisions about your money stay yours.
+
 ## What you can ask
 
 - How much did I spend on groceries each month this year?
