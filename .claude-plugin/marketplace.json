@@ -1,0 +1,15 @@
+{
+  "name": "fyncora",
+  "description": "Fyncora's own plugin for Claude: your money, goals, tasks and habits, and a review of your month.",
+  "owner": {
+    "name": "Fyncora",
+    "email": "hello@fyncora.com"
+  },
+  "plugins": [
+    {
+      "name": "fyncora",
+      "source": "./",
+      "description": "Ask Claude about your own spending, accounts, budgets, bills, goals and habits in Fyncora, add tasks, transactions and check-ins, and review your month. Needs a Fyncora account with a trial or a Premium plan."
+    }
+  ]
+}
